@@ -1,5 +1,8 @@
+#Product Name
+postAR
+
 # Overview
-- AR post-it notes that users can see and interact with 
+- Revolutionary, collaborative AR post-it notes that users can create, comment on and share with one another in real time.  
 
 # what problem are we solving
 - save trees
